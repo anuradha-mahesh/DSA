@@ -1,4 +1,4 @@
-package FindMissingNumber;
+
 
 public class FindMissingNumberBrute {
     public static int findMissingNumberBrute(int[] arr) {

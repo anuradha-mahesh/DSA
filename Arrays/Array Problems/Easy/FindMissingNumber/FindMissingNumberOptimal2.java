@@ -1,4 +1,4 @@
-package FindMissingNumber;
+
 
 public class FindMissingNumberOptimal2 {
     

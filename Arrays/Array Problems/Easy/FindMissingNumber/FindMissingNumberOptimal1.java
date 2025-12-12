@@ -1,4 +1,4 @@
-package FindMissingNumber;
+
 
 public class FindMissingNumberOptimal1 {
     public static int findMissingNumberOptimal1(int[] arr) {
