@@ -2,7 +2,7 @@ import java.util.*;
 
 public class RearrangeElementsbySignBrute {
     
-    public static ArrayList<Integer> buysell(int[] arr) {
+    public static ArrayList<Integer> alternateNumbers(int[] arr) {
         int n = arr.length;
         ArrayList<Integer> pos = new ArrayList<>();
         ArrayList<Integer> neg = new ArrayList<>();
@@ -25,7 +25,7 @@ public class RearrangeElementsbySignBrute {
 
     public static void main(String args[]) {
         int[] arr = { 2,1,-3,-1,3,-2 };
-        System.out.println( buysell(arr));
+        System.out.println(alternateNumbers(arr));
     }
 }
 
