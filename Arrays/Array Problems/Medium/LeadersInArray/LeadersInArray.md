@@ -38,8 +38,6 @@ function findLeaders(array):
 n = length of array
 leaders = empty list
 
-php
-Copy code
 for i from 0 to n-1:
     isLeader = true
 
@@ -52,8 +50,6 @@ for i from 0 to n-1:
         add array[i] to leaders
 
 return leaders
-csharp
-Copy code
 
 ### Time Complexity
 
@@ -77,8 +73,6 @@ n = length of array
 leaders = empty list
 maxFromRight = -infinity
 
-sql
-Copy code
 for i from n-1 down to 0:
     if array[i] > maxFromRight:
         add array[i] to leaders
@@ -86,8 +80,7 @@ for i from n-1 down to 0:
 
 reverse leaders
 return leaders
-scss
-Copy code
+
 
 ### Time Complexity
 
