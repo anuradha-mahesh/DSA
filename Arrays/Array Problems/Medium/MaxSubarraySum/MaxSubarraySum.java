@@ -1,5 +1,3 @@
-package MaxSubarraySum;
-
 public class MaxSubarraySum {
     public static long maxSubarraySum(int[] arr, int n) {
         long maxi = Long.MIN_VALUE; // maximum sum so far
