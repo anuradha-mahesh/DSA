@@ -1,4 +1,4 @@
-public class SetMatrixZeroBetterOptimal {
+public class SetMatrixZeroOptimal {
 
     public static void setZeroes(int[][] matrix) {
 
