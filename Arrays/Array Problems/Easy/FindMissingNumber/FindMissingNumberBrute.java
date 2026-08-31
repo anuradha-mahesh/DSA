@@ -8,6 +8,7 @@ public class FindMissingNumberBrute {
             for (int j = 0; j < arr.length; j++) {
                 if (arr[j] == i) {
                     flag = 1;
+                    break;
                 }
             }
 
