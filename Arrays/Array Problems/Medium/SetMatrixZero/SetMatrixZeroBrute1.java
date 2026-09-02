@@ -1,3 +1,5 @@
+package SetMatrixZero;
+
 import java.util.Arrays;
 
 public class SetMatrixZeroBrute1 {

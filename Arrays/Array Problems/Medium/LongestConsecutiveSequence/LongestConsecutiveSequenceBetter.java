@@ -1,3 +1,5 @@
+package LongestConsecutiveSequence;
+
 import java.util.Arrays;
 
 public class LongestConsecutiveSequenceBetter {

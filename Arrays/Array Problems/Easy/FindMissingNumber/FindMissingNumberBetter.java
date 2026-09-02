@@ -1,3 +1,5 @@
+package FindMissingNumber;
+
 public class FindMissingNumberBetter {
     public static int findMissingNumberBetter(int[] arr) {
         int n = arr.length+1;

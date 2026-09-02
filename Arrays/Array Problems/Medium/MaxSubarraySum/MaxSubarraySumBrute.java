@@ -1,3 +1,5 @@
+package MaxSubarraySum;
+
 public class MaxSubarraySumBrute {
    
     public static int maxSubarraySum(int[] arr) {

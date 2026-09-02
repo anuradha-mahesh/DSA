@@ -1,3 +1,5 @@
+package NextPermutation;
+
 public class NextPermutationOptimal {
 
     public static void nextPermutation(int[] nums) {

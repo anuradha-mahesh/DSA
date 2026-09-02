@@ -1,3 +1,4 @@
+package SetMatrixZero;
 import java.util.*;
 
 public class SetMatrixZeroBetter {

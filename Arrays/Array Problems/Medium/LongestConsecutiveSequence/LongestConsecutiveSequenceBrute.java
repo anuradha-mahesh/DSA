@@ -1,3 +1,5 @@
+package LongestConsecutiveSequence;
+
 public class LongestConsecutiveSequenceBrute {
 
      private static boolean linearSearch(int[] a, int num) {

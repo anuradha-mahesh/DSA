@@ -1,3 +1,4 @@
+package SetMatrixZero;
 public class SetMatrixZeroOptimal {
 
     public static void setZeroes(int[][] matrix) {
