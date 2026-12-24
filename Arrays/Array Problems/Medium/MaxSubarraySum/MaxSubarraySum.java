@@ -23,6 +23,26 @@ public class MaxSubarraySum {
         return maxi;
     }
 
+
+
+
+    //    public static int maxSubArray(int[] nums) {
+    //     long sum = nums[0];
+    //     long maxi = nums[0];
+
+    //     for (int i = 1; i < nums.length; i++) {
+
+    //         // Start a new subarray or extend the previous one
+    //         sum = Math.max(nums[i], sum + nums[i]);
+
+    //         // Update the maximum subarray sum
+    //         maxi = Math.max(maxi, sum);
+    //     }
+
+    //     return (int) maxi;
+    // }
+
+
     public static void main(String args[]) {
         int[] arr = { -2, 1, -3, 4, -1, 2, 1, -5, 4 };
         int n = arr.length;

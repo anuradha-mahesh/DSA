@@ -1,4 +1,4 @@
-package LongestConsecutiveSequence;
+
 
 import java.util.Arrays;
 
